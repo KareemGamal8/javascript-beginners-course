@@ -1,69 +1,69 @@
-# JavaScript Basics Assignments
+# JavaScript String Assignments
 
-Welcome to your first set of JavaScript assignments! These tasks are designed to help you practice the concepts of variable declaration, naming conventions, and the differences between `var`, `let`, and `const` covered in `script.js`.
-
----
-
-## 📝 Assignment 1: Variable Declaration & Re-assignment
-**Goal:** Practice the core mechanics of `var`, `let`, and `const`.
-
-1. Declare a variable named `score` using `var` and set it to `10`.
-2. Declare a variable named `userName` using `let` and set it to `"Ahmed"`.
-3. Declare a variable named `PI` using `const` and set it to `3.14`.
-4. Try to update `score` to `20` and `userName` to `"Kareem"`.
-5. Try to update `PI` to `3.15`.
-6. **Task:** Use `console.log()` to see the results. What happens when you try to change `PI`? Write a comment in your code explaining why.
+Welcome to your string manipulation assignments! These tasks refer to concepts covered in `script.js` and will help you master concatenation, template literals, indexing, and core string methods.
 
 ---
 
-## 📝 Assignment 2: Naming Conventions & Debugging
-**Goal:** Master the rules of naming variables in JavaScript.
+## 📝 Assignment 1: Concatenation vs. Template Literals
+**Goal:** Practice combining strings using different techniques.
 
-Below is a list of variable declarations that contain errors. Some are valid, and some are not.
-1. `let 1stPlace = "Winner";`
-2. `let _user_name = "Kareem";`
-3. `let user-name = "Ahmed";`
-4. `let $price = 100;`
-5. `let var = 5;`
-
-**Task:** Create a new script, identify the invalid ones, and fix them so the code runs without errors. Use camelCase for your final versions.
+1. Declare two variables: `firstName` and `lastName`.
+2. Assign them your actual first and last name.
+3. Declare an `age` variable with your age.
+4. Using the `+` concatenation operator, output a welcome message like: `"Welcome Kareem Gamal, Your age is 25"`.
+5. Re-create the exact same sentence using Template Literals (backticks ``` ` ```) and interpolation (`${}`).
 
 ---
 
-## 📝 Assignment 3: The Hoisting Challenge
-**Goal:** Understand the "creation phase" and why order matters.
+## 📝 Assignment 2: Indexing and Special Characters
+**Goal:** Access specific characters and use escape sequences.
 
-1. Create a variable using `var` *after* a `console.log()` that tries to print it.
-2. Create a variable using `let` *after* a `console.log()` that tries to print it.
-3. Observe the console for both.
-4. **Task:** Explain in your own words the difference between the `undefined` result and the `ReferenceError`.
-
----
-
-## 📝 Assignment 4: Shopping Cart (Math & Strings)
-**Goal:** Use variables for basic logic and concatenation.
-
-1. Declare a constant for a store name: `STORE_NAME = "TechHub"`.
-2. Declare variables using `let` for:
-   - `productPrice`: 250
-   - `quantity`: 2
-   - `discount`: 50
-3. Calculate the `finalTotal` (Price * Quantity - Discount).
-4. **Task:** Print a professional message to the console that says:
-   *"Welcome to TechHub! Your total for 2 items is 450."*
-   *(Ensure you use the variables you created to build this string).*
+1. Declare a string: `let text = "JavaScript for Beginners";`.
+2. Use bracket notation (`[]`) to print the very first character of the string.
+3. Print the very last character of the string using the dynamically calculated `text.length - 1`.
+4. Create a new string that uses escape characters to output text on two separate lines, with quotes around a specific word. For example:
+   ```
+   Lorem ipsum dolor sit amet
+   "consectetur" adipisicing elit.
+   ```
+   *(Hint: Use `\n` for a new line and `\"` for quotation marks).*
 
 ---
 
-## 📝 Assignment 5: The "Difference Table" Implementation
-**Goal:** Solidify your theoretical knowledge by writing code that proves it.
+## 📝 Assignment 3: String Extraction (slice & substring)
+**Goal:** Understand how to extract portions of a string and the core differences between methods.
 
-**Task:** Write three small blocks of code in your script that demonstrate:
-1. Why `var` allows re-declaration but `let` does not.
-2. Why `const` must be initialized (assigned a value immediately) whereas `let` can be declared and then assigned later.
-3. Why `const` values cannot be changed after assignment.
+1. Declare: `let phrase = "Frontend Developer Journey";`.
+2. Extract the word `"Developer"` using the `.slice()` method.
+3. Extract the word `"Frontend"` using the `.substring()` method.
+4. Now, attempt to extract `"Journey"` using negative indices (e.g., `-7`) in both `.slice()` and `.substring()`. 
+5. Write a comment explaining why `slice()` successfully processes negative indexing while `substring()` does not.
+
+---
+
+## 📝 Assignment 4: Trimming and Changing Case
+**Goal:** Clean up strings and standardize text formatting.
+
+1. Declare a messy variable: `let noisyData = "    hElLo, wOrLd!    ";`.
+2. Use a built-in method to remove the unnecessary spaces at the beginning and end of the string.
+3. Convert the cleaned string entirely to lowercase.
+4. Convert the cleaned string entirely to uppercase.
+5. Challenge: Try chaining methods together so that you trim and uppercase the string in a single line of code! (e.g. `noisyData.method1().method2()`).
+
+---
+
+## 📝 Assignment 5: Search, Replace, and Immutability
+**Goal:** Find/Replace content and demonstrate that primitive strings cannot be mutated in place.
+
+1. Declare a string: `let statement = "I love Java. Java is very powerful.";`.
+2. Check if the string contains the word `"Java"` using the `.includes()` method. Console log the boolean result.
+3. Use `.replace()` to change the first occurrence of `"Java"` to `"JavaScript"`.
+4. Use `.replaceAll()` to change **all** occurrences of `"Java"` to `"JavaScript"`.
+5. **The Immutability Test:** In JavaScript, primitive strings are immutable. Prove this by trying to change the first character directly:
+   `statement[0] = "U";`
+   Then, `console.log(statement)`. Notice how the string remains unchanged!
 
 ---
 
 > [!TIP]
-> Always check your browser's console (F12) or your terminal output to debug errors. Errors are your best friend in learning!
+> String methods do not change the original string itself; they return a *newly generated* modified string. If you want to keep the changes, you must assign the result to a new variable or back to the original one!

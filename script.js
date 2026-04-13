@@ -1,159 +1,79 @@
-// console.log(5); // number
+/** =============== String =============== */
+// let username = "Kareem";
 
-// console.log("Hello world"); // string
-
-// var num = 2;
-
-// console.log(num * 1);
-// console.log(num * 2);
-// console.log(num * 3);
-// console.log(num * 4);
-// console.log(num * 5);
-
-// var username = "Ahmed";
-
-// // Concatenation
-// console.log("Hello" + " " + username);
-
-// var username = "kareem";
-// $ _
-// var user_name = "kareem";
-// var $user$name = "kareem";
-// var username5 = "kareem"
-
-// var username = "kareem";
-
-// console.log(UserNamE);
-// console.log(username);
-// var var = 4 => Error
-
-// var username = "kareem";
-// var userNameAndPassword = "kareem";
-// var UserNameAndPassword = "kareem";
-// var user_name_and_password = "kareem";
-
-// var username = "Kareem";
-
-// var username => Declaration - تعريف
-// = Kareem => Assign value - تمرير قيمة
-
-// var username;
-
-// username = "Kareem";
+// let username = new String("Kareem");
 
 // console.log(username);
 
-// var num = 5;
+// Concatenation
+// let username = "Kareem";
 
-// var num = 6;
+// let userAge = 25;
 
-// console.log(num);
+// console.log("welcome" + " " + username + " " + "Your age is " + userAge);
 
-// Initialization
-// var num = 2;
-// console.log(num * 1);
-// console.log(num * 2);
-// console.log(num * 3);
-// console.log(num * 4);
-// console.log(num * 5);
-// console.log("======================");
+// Special Characters
+// console.log(
+//   "Lorem ipsum \b dolor sit amet \f consectetur \nadipisicing elit. Eum, vero.\n Dolores cupiditate delectus, alias incidunt \t ipsa quod fugit et magni corporis? Sunt earum maiores quae nostrum quam totam cupiditate facilis.",
+// );
 
-// // Re assign
-// num = 3;
-// console.log(num + 1);
-// console.log(num + 2);
-// console.log(num + 3);
-// console.log(num + 4);
-// console.log(num + 5);
+// console.log("Welcome, \"Kareem\"");
 
-// Multiple variables with the same name
-// var num = 4;
+// Template literals
 
-// var num = 5;
+// console.log(`Kareem Gamal`);
 
-// var num = 6;
+// let username = "Kareem";
 
-// console.log(num);
+// let userAge = 25;
 
-// Use variable before declaration
-// console.log(num + 1);
-// console.log(num + 2);
-// console.log(num + 3);
-// console.log(num + 4);
-// console.log(num + 5);
+// console.log(`Welcome ${username} \\, your age is ${userAge}`);
 
-// var num = 5;
+// String Methods
 
-// Re-assign
-// var num = 2;
+// let hello = "Hello, wrold, Kareem";
 
-// num = 4;
+// Length VS Index
+// Length = index + 1
+// console.log(hello[0]);
+// console.log(hello[1]);
+// console.log(hello[7]);
+// console.log(hello[hello.length - 1]);
 
-// num = 7;
+// console.log(hello.length);
 
-// console.log(num);
+// console.log(hello.includes("Hello"));
+// console.log(hello.replace("l", "m"));
+// console.log(hello.replaceAll("l", "m"));
 
-/** ========== let ========== */
-// let num = 8;
+// let username = "KAREEM";
+// console.log(username.toLowerCase());
 
-// console.log(8);
+// let username = "kareem";
+// console.log(username.toUpperCase());
 
-/** Multiple variables with the same name */
-// let num = 6;
+// String is immutable 
 
-// let num = 7;
-
-// console.log(num);
-
-/** Use variable before declaration */
-// console.log(name);
-
-// let name = "Kareem";
-
-// /** Re-assign */
-// let name = "Ahmed";
-
-// name2 = "Kareem";
-
-// console.log(name2);
-
-/** ========== Const ========== */
-// const num = 8;
-
-// console.log(8);
-
-/** Multiple variables with the same name */
-// const num = 6;
-
-// const num = 7;
-
-// console.log(num);
-
-/** Use variable before declaration */
+// let username = "Kareem Gamal";
+// console.log(username.slice(5));
 // console.log(username);
+// console.log(username.slice(0, 7));
+// console.log(username.slice(7));
+// console.log(username.slice(-4, -4));
+// console.log(username.slice(0, 7));
+// console.log(username.slice(-5, -1));
 
-// const username = "Kareem";
+// console.log(username.substring(6));
+// console.log(username.substring(-5, -1));
 
- /** Re-assign */
-// const username = "Ahmed"; // Const = > Constant => ثابت
+// Slice => + & -
+// Substring => +
+// 2 > 1;
 
-// username = "Kareem";
+// console.log(typeof username);
 
-// console.log(username);
+// let message = "    Hello World   ";
 
-/** ================= Summary ================= */
-
-/** Multiple variables with the same name */
-// var => Normal
-// let => error
-// const => error
-
-/** Use variable before declaration */
-// var => undefined
-// let => error
-// const => error
- 
- /** Re-assign */
-// var => Normal
-// let => Normal
-// const => error
+// console.log(message.trim());
+// console.log(message.trimStart());
+// console.log(message.trimEnd());
