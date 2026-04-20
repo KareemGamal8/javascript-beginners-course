@@ -1,69 +1,58 @@
-# JavaScript String Assignments
+# JavaScript Number Assignments
+---
 
-Welcome to your string manipulation assignments! These tasks refer to concepts covered in `script.js` and will help you master concatenation, template literals, indexing, and core string methods.
+## 📝 Assignment 1: Basic Operations & Power
+**Goal:** Practice fundamental math and the exponentiation operator.
+
+1. Declare two variables: `base = 10` and `height = 5`.
+2. Calculate the area of a triangle (`0.5 * base * height`) and log it.
+3. Calculate 2 to the power of 8 (2^8) using the exponentiation operator (`**`) and log the result.
+4. Calculate the result of `(5 + 3) * 2` and log it. Compare it with `5 + 3 * 2`. Explain the difference.
 
 ---
 
-## 📝 Assignment 1: Concatenation vs. Template Literals
-**Goal:** Practice combining strings using different techniques.
+## 📝 Assignment 2: Remainder & Logic
+**Goal:** Use the remainder operator (`%`) to solve simple problems.
 
-1. Declare two variables: `firstName` and `lastName`.
-2. Assign them your actual first and last name.
-3. Declare an `age` variable with your age.
-4. Using the `+` concatenation operator, output a welcome message like: `"Welcome Kareem Gamal, Your age is 25"`.
-5. Re-create the exact same sentence using Template Literals (backticks ``` ` ```) and interpolation (`${}`).
-
----
-
-## 📝 Assignment 2: Indexing and Special Characters
-**Goal:** Access specific characters and use escape sequences.
-
-1. Declare a string: `let text = "JavaScript for Beginners";`.
-2. Use bracket notation (`[]`) to print the very first character of the string.
-3. Print the very last character of the string using the dynamically calculated `text.length - 1`.
-4. Create a new string that uses escape characters to output text on two separate lines, with quotes around a specific word. For example:
-   ```
-   Lorem ipsum dolor sit amet
-   "consectetur" adipisicing elit.
-   ```
-   *(Hint: Use `\n` for a new line and `\"` for quotation marks).*
+1. Declare a variable `num = 17`.
+2. Calculate the remainder of `num` divided by `3` and log it.
+3. How can you use the `%` operator to check if a number is **Even** or **Odd**? Write a small code snippet to check if `10` and `7` are even or odd.
+4. Predict the result of `10 % 2` and `10 % 3` before running the code.
 
 ---
 
-## 📝 Assignment 3: String Extraction (slice & substring)
-**Goal:** Understand how to extract portions of a string and the core differences between methods.
+## 📝 Assignment 3: Type Casting & Conversion
+**Goal:** Convert between strings and numbers effectively.
 
-1. Declare: `let phrase = "Frontend Developer Journey";`.
-2. Extract the word `"Developer"` using the `.slice()` method.
-3. Extract the word `"Frontend"` using the `.substring()` method.
-4. Now, attempt to extract `"Journey"` using negative indices (e.g., `-7`) in both `.slice()` and `.substring()`. 
-5. Write a comment explaining why `slice()` successfully processes negative indexing while `substring()` does not.
-
----
-
-## 📝 Assignment 4: Trimming and Changing Case
-**Goal:** Clean up strings and standardize text formatting.
-
-1. Declare a messy variable: `let noisyData = "    hElLo, wOrLd!    ";`.
-2. Use a built-in method to remove the unnecessary spaces at the beginning and end of the string.
-3. Convert the cleaned string entirely to lowercase.
-4. Convert the cleaned string entirely to uppercase.
-5. Challenge: Try chaining methods together so that you trim and uppercase the string in a single line of code! (e.g. `noisyData.method1().method2()`).
+1. Declare `let price = "100"`.
+2. Convert `price` to a number using three different ways:
+   - The unary plus (`+`) operator.
+   - The `Number()` function.
+   - `Number.parseInt()`.
+3. Declare `let decimal = "12.55Kareem"`. Use `Number.parseFloat()` to extract only the number part.
+4. Convert a number `let age = 25` back to a string using two different methods (`String()` and `.toString()`).
 
 ---
 
-## 📝 Assignment 5: Search, Replace, and Immutability
-**Goal:** Find/Replace content and demonstrate that primitive strings cannot be mutated in place.
+## 📝 Assignment 4: Precision & Checks
+**Goal:** Control decimal places and validate number types.
 
-1. Declare a string: `let statement = "I love Java. Java is very powerful.";`.
-2. Check if the string contains the word `"Java"` using the `.includes()` method. Console log the boolean result.
-3. Use `.replace()` to change the first occurrence of `"Java"` to `"JavaScript"`.
-4. Use `.replaceAll()` to change **all** occurrences of `"Java"` to `"JavaScript"`.
-5. **The Immutability Test:** In JavaScript, primitive strings are immutable. Prove this by trying to change the first character directly:
-   `statement[0] = "U";`
-   Then, `console.log(statement)`. Notice how the string remains unchanged!
+1. Declare `let pi = 3.1415926535`.
+2. Format `pi` to show only **2 decimal places** using `.toFixed()`. Log the result.
+3. Use `Number.isInteger()` to check if `4` and `4.5` are integers.
+4. Use `Number.isNaN()` to check if `Number("Kareem")` results in `NaN`.
+
+---
+
+## 📝 Assignment 5: The Math Object
+**Goal:** Work with rounding and random numbers.
+
+1. Declare `let rating = 4.7`.
+2. Use `Math.floor()`, `Math.ceil()`, and `Math.round()` on `rating` and log each result.
+3. Generate a random decimal between `0` and `1` using `Math.random()`.
+4. **Challenge:** Generate a random **integer** between `1` and `10`. (Hint: Combine `Math.random()` with `Math.floor()`).
 
 ---
 
 > [!TIP]
-> String methods do not change the original string itself; they return a *newly generated* modified string. If you want to keep the changes, you must assign the result to a new variable or back to the original one!
+> Remember that `toFixed()` returns a **string**, not a number! If you need to perform more math on it, you might need to convert it back to a number.

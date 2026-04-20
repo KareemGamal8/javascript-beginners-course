@@ -1,79 +1,195 @@
-/** =============== String =============== */
+/**================== Number ================== */
+// let num = 5; // Integer
+// let otherNum = 5.5; // Float
+// let negativeNum = -5;
+
+// console.log(num, otherNum, negativeNum);
+// console.log(typeof num);
+
+// Mathematical Operations
+// () => * / => + -
+// console.log((5 + 1) * 8);
+// console.log(5 + 1 * 8);
+
+// Power
+// console.log(8 ** 2);
+// console.log(7 ** 3);
+// console.log(2 ** 8);
+
+// Remainder
+// console.log(9 / 2);
+// console.log(9 % 2);
+// // 9 / 2 => Float => 9 - 1 => 8
+// // 8 / 2 => 4 => integer
+
+// console.log(17 % 3);
+// 17 / 3 => Float => 17 - 1 => 16
+// 16 / 3 => Float => 16 - 1 => 15
+// 15 / 3 => Integer
+
+// console.log(31 % 4);
+// 31 / 4 => 31 - 1 = 30
+// 30 / 4 => 30 - 1 = 29
+// 29 / 4 => 29 - 1 = 28
+// 28 / 4 => Integer
+
+// Type Casting
+// let num1 = 4;
+
+// let num2 = "4";
+
+// console.log(num1 + num2);
+
+// console.log(typeof (num1 + num2));
+
+// console.log("===================");
+
+// Plus
+// console.log(num1 + +num2);
+
+// console.log(typeof (num1 + +num2));
+
+// console.log("===================");
+
+// Number Object
+// console.log(num1 + Number(num2));
+
+// console.log(typeof (num1 + Number(num2)));
+
+// let num3 = 6;
+
+// console.log(typeof num2);
+// console.log(typeof Number(num2));
+
+// console.log(String(num3));
+
+// console.log(typeof String(num3));
+
+// let username = "6Kareem6";
+
+// let num2 = "4434343";
+
+// console.log(+username);
+// console.log(Number(username));
+// console.log(Number(num2));
+
+// NaN => Not a Number
+
+// Number Methods
+
+// let num = "123hghghg";
+
+// console.log(Number(num));
+
+// console.log(Number.parseInt(num));
+
+// let num2 = "hghghgh1212121hghghghgh";
+
+// let num3 = "Kareem123";
+
+// console.log(Number.parseInt(num)); // 123
+
+// console.log(Number.parseInt(num2)); // NaN
+
+// console.log(Number.parseInt(num3)); // NaN
+
+// let num = "123.5Kareem";
+
+// console.log(Number.parseInt(num)); // => Integer
+// console.log(Number.parseFloat(num)); // => Float
+
 // let username = "Kareem";
 
-// let username = new String("Kareem");
+// let num = 123;
 
-// console.log(username);
+// isNaN => is not a number
+// if it is not a number ,return true, otherwise return false
 
-// Concatenation
-// let username = "Kareem";
+// console.log(Number.isNaN(username)); // true => need a number
+// console.log(isNaN(username)); // true => need any thing
+// console.log(Number.isNaN(num)); // false
 
-// let userAge = 25;
+// let numFloat = 1.05;
 
-// console.log("welcome" + " " + username + " " + "Your age is " + userAge);
+// let num = 5;
 
-// Special Characters
-// console.log(
-//   "Lorem ipsum \b dolor sit amet \f consectetur \nadipisicing elit. Eum, vero.\n Dolores cupiditate delectus, alias incidunt \t ipsa quod fugit et magni corporis? Sunt earum maiores quae nostrum quam totam cupiditate facilis.",
-// );
+// console.log(Number.isInteger(numFloat)); // False
 
-// console.log("Welcome, \"Kareem\"");
+// console.log(Number.isInteger(num)); // True
 
-// Template literals
+// is => true / false => Check
 
-// console.log(`Kareem Gamal`);
+// console.log(String(12));
 
-// let username = "Kareem";
+// console.log(typeof String(12));
 
-// let userAge = 25;
+// console.log(num.toString())
 
-// console.log(`Welcome ${username} \\, your age is ${userAge}`);
+// Methods inside Number Object
 
-// String Methods
+// Methods inside the number
+// let num = 12.43123;
 
-// let hello = "Hello, wrold, Kareem";
+// console.log(num.toFixed(2));
 
-// Length VS Index
-// Length = index + 1
-// console.log(hello[0]);
-// console.log(hello[1]);
-// console.log(hello[7]);
-// console.log(hello[hello.length - 1]);
+// let num2 = 5.16;
 
-// console.log(hello.length);
+// console.log(num2.toFixed(1)); // 5.6
 
-// console.log(hello.includes("Hello"));
-// console.log(hello.replace("l", "m"));
-// console.log(hello.replaceAll("l", "m"));
+// let num3 = 5.53;
 
-// let username = "KAREEM";
-// console.log(username.toLowerCase());
+// console.log(num3.toFixed(1)); // 5.5
 
-// let username = "kareem";
-// console.log(username.toUpperCase());
+// let num4 = 535.126578
 
-// String is immutable 
+// console.log(num4.toFixed(2));
 
-// let username = "Kareem Gamal";
-// console.log(username.slice(5));
-// console.log(username);
-// console.log(username.slice(0, 7));
-// console.log(username.slice(7));
-// console.log(username.slice(-4, -4));
-// console.log(username.slice(0, 7));
-// console.log(username.slice(-5, -1));
+// 535.12 - 535.13
 
-// console.log(username.substring(6));
-// console.log(username.substring(-5, -1));
+// 0 1 2 3 4 => As is
 
-// Slice => + & -
-// Substring => +
-// 2 > 1;
+// 5 6 7 8 9 => + 1
 
-// console.log(typeof username);
+// let price = 2576324;
 
-// let message = "    Hello World   ";
+// console.log(price.toLocaleString());
 
-// console.log(message.trim());
-// console.log(message.trimStart());
-// console.log(message.trimEnd());
+// Methods inside Math object
+
+// let num = 1.7;
+
+// console.log(Math.ceil(num));
+
+// let num2 = 35.5674545;
+
+// console.log(Math.ceil(num2));
+
+// let num = 1.7;
+
+// console.log(Math.floor(num));
+
+// let num2 = 35.5674545;
+
+// console.log(Math.floor(num2));
+
+// Ceil => سطح
+
+// Floor => أرض
+
+// let num = 1.6;
+
+// console.log(Math.round(num));
+
+// let num2 = 35.5517;
+
+// // 35.5 => 5 > 4 =>
+
+// console.log(Math.round(num2));
+
+// ceil - floor - round
+
+// console.log(Number.MAX_SAFE_INTEGER);
+
+// console.log(Number.MIN_SAFE_INTEGER);
+
+// console.log(Math.random());
