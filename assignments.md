@@ -1,5 +1,3 @@
-> Remember that `toFixed()` returns a **string**, not a number! If you need to perform more math on it, you might need to convert it back to a number.
-
 # JavaScript Comparison & Logical Operators Assignments
 
 ---
@@ -52,3 +50,28 @@
 2. Try `isNaN("5")` and log the result.
 3. Try `isNaN(5)` and log the result.
 4. Try `2 == "2asd"` and log the result. Explain why it returns what it does.
+
+============================================================================
+
+## Assignments: JavaScript Conditions
+
+1. **Pass/Fail Check**
+   - Write a program that takes a student's score as a variable. If the score is 50 or above, print "Pass". Otherwise, print "Fail".
+
+2. **Even or Odd**
+   - Write a program that checks if a given number is even or odd and prints the result.
+
+3. **Age Verification**
+   - Create a program that checks if a person is allowed to enter a club. The person must be 18 or older and have an ID (use two variables: `age` and `hasID`). Print an appropriate message.
+
+4. **Grade Evaluation**
+   - Write a program that takes a grade letter (A, B, C, D, F) and prints the corresponding evaluation (Excellent, Very good, Good, Pass, Fail). Use a switch statement.
+
+5. **Simple Calculator**
+   - Create a program that takes two numbers and an operator (+, -, \*, /). Use a switch statement to print the result of the operation.
+
+6. **Login System**
+   - Write a program that checks if a password entered by the user matches the correct password. Print a success message if correct, otherwise print an error message.
+
+7. **Day of the Week**
+   - Write a program that takes a number (1-7) and prints the corresponding day of the week using a switch statement. Print "Invalid number" for any other input.

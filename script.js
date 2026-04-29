@@ -1,69 +1,129 @@
-/**================== Comparison & logical Operators &  ================== */
-// Comparison Operations
-// > < == === >= <=
+/**================== Conditions ================== */
+// If else condition
+// let studentGrade = 49;
 
-// console.log(5 > 4);  Greater than
+// if (studentGrade >= 80) {
+//   console.log("Excellent");
+// }
 
-// console.log(4 > 5);
+// if (studentGrade >= 50 && studentGrade < 60) {
+//   console.log("Good");
+// }
 
-// let num1 = 10;
+// if (studentGrade < 50) {
+//   console.log("Bad");
+// }
 
-// let num2 = 5;
+// Nested if
 
-// console.log(num1 < num2); Less than
+// let studentGrade = 45;
 
-// console.log(num2 < num1);
+// if (studentGrade >= 80) {
+//   console.log("Excellent");
+// } else if (studentGrade >= 60 && studentGrade < 80) {
+//   console.log("Very good");
+// } else if (studentGrade >= 50 && studentGrade < 60) {
+//   console.log("Good");
+// } else {
+//   console.log("Bad");
+// }
 
-// let num1 = 10;
+// let password = "Kareem12345";
 
-// let num2 = "5"; // => Number
-// Auto type casting
-// console.log(num1 > num2);
+// if (password === "Kareem1234") {
+//   console.log("تم تسجيل الدخول بنجاح");
+// } else {
+//   console.log("كلمة السر غير صحيحة");
+// }
 
-// console.log(4 == "4"); // Double equal => By value => Type casting
-// console.log(4 === "4"); // Triple equal => By value & type
+// let age = 29;
 
-// console.log(2 == "2asd");
+// let hasID = false;
 
-// console.log(2 == 3);
+// if (age <= 18 && hasID) {
+//   console.log("مسموح لك بالدخول");
+// } else {
+//   console.log("غير مسموح");
+// }
 
-// console.log(7 >= 7); // Greater than or equal
-// console.log(5 <= 5); // Less than than or equal
-// console.log(7 <= 6);
+// console.log(8 % 2);
+// console.log(9 % 2);
 
-// Logical Operators
-// && || !
+// console.log(21 % 2);
+// console.log(22 % 2);
 
-// console.log(5 > 6 && 7 >= 7); // && => And
-// // false - true
-// console.log(6 > 3 && 10 <= 15 && 8 === "8");
-// 6 > 3 => true
-// 10 <= 15 => true
-// 8 === "8" => false
+// let num = 22;
 
-// && => ||
+// if (num % 2 === 0) {
+//     console.log("Even")
+// }
 
-// console.log(5 > 6 || 7 >= 7); // Or
-// console.log((12 > 8 && 10 <= 15) || (7 == "8" && 8 <= 9));
-// 12 > 8 => true
-// 10 <= 15 => true
-// 7 == "8" => false
-// (12 > 8 && 10 <= 15) => true
-// (7 == "8" && 8 <= 9)
-// console.log(12 > 8 || (10 <= 15 && 7 == "8") || 8 <= 9);
-// 12 > 8 => true
-// (10 <= 15 => true && 7 == "8" => false) => false
-// true
-// true || false || true
+// زوجي => Even
+// فردي => Odd
 
-// console.log(12 > 8 || (10 <= 15 && 7 == "8" && 8 <= 9));
-// 12 > 8 => true
-// (10 <= 15 => true && 7 == "8" => false && 8 <= 9 => true)
-// (true && false && true) => false
-// true || false
+// Switch Case
 
-// ! => Not
-// console.log(5 != 5); // => Not equal By value
-// console.log(5 !== "5"); // => Not equal By value & type
-// console.log(5 !== "5");
-// console.log(!isNaN("a"));
+// let day = 6;
+
+// switch (day) {
+//   case 1:
+//     console.log("Saturday");
+//     break;
+//   case 2:
+//     console.log("Sunday");
+//     break;
+//   case 3:
+//     console.log("Monday");
+//     break;
+//   default:
+//     console.log("Invalid number");
+// }
+
+// let num1 = 32;
+
+// let num2 = 8;
+
+// let operator = "$";
+
+// switch (operator) {
+//   case "+":
+//     console.log(num1 + num2);
+//     break;
+//   case "-":
+//     console.log(num1 - num2);
+//     break;
+//   case "*":
+//     console.log(num1 * num2);
+//     break;
+//   case "/":
+//     console.log(num1 / num2);
+//     break;
+//   default:
+//     console.log("Invalid operator");
+// }
+
+// A => Excellent B => Very good C => Good D => Pass F => Fail
+
+// For copy => alt + shift + Arrow up / Arrow down
+
+let grade = "T";
+
+switch (grade) {
+  case "A":
+    console.log("Excellent");
+    break;
+  case "B":
+    console.log("Very good");
+    break;
+  case "C":
+    console.log("Good");
+    break;
+  case "D":
+    console.log("Pass");
+    break;
+  case "F":
+    console.log("Fail");
+    break;
+  default:
+    console.log("Invalid grade");
+}
